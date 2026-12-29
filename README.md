@@ -5,6 +5,7 @@
 ![Banner de Luis Acuña, desarrollador Oracle de Paraguay](assets/banner.png)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis_Acu%C3%B1a-0A66C2?style=flat-square)](https://www.linkedin.com/in/luis-alejandro-acu%C3%B1a-m%C3%A9ndez-20a58731a/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-ver_p%C3%A1gina-0a1a2e?style=flat-square)](https://luis-godo.github.io/mi-portafolio/)
 [![Correo](https://img.shields.io/badge/Correo-goodyluis2%40gmail.com-f5ad3d?style=flat-square)](mailto:goodyluis2@gmail.com)
 ![Disponible para trabajo remoto](https://img.shields.io/badge/Disponible-trabajo_remoto-2ea44f?style=flat-square)
 
